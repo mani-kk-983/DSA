@@ -80,6 +80,7 @@ This repository is continuously updated as I learn and practice more problems.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/mani-kk-983/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/mani-kk-983/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/mani-kk-983/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
@@ -156,6 +157,7 @@ This repository is continuously updated as I learn and practice more problems.
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/mani-kk-983/DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/mani-kk-983/DSA/tree/master/0050-powx-n) |
 ## Tree
 |  |
@@ -173,4 +175,8 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/mani-kk-983/DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
