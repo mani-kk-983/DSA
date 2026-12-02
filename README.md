@@ -58,6 +58,7 @@ This repository is continuously updated as I learn and practice more problems.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/mani-kk-983/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mani-kk-983/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mani-kk-983/DSA/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
@@ -121,6 +122,7 @@ This repository is continuously updated as I learn and practice more problems.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/mani-kk-983/DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
 | [0560-subarray-sum-equals-k](https://github.com/mani-kk-983/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Greedy
