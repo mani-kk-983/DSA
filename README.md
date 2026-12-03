@@ -115,6 +115,7 @@ This repository is continuously updated as I learn and practice more problems.
 | ------- |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/mani-kk-983/DSA/tree/master/0020-valid-parentheses) |
+| [0796-rotate-string](https://github.com/mani-kk-983/DSA/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
@@ -184,4 +185,8 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mani-kk-983/DSA/tree/master/0002-add-two-numbers) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/mani-kk-983/DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
