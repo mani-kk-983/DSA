@@ -64,6 +64,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
 | [0162-find-peak-element](https://github.com/mani-kk-983/DSA/tree/master/0162-find-peak-element) |
+| [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/mani-kk-983/DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/mani-kk-983/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mani-kk-983/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -89,6 +90,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0050-powx-n](https://github.com/mani-kk-983/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/mani-kk-983/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mani-kk-983/DSA/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/mani-kk-983/DSA/tree/master/0258-add-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mani-kk-983/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -162,6 +164,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mani-kk-983/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mani-kk-983/DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
 | [0905-sort-array-by-parity](https://github.com/mani-kk-983/DSA/tree/master/0905-sort-array-by-parity) |
 ## Enumeration
 |  |
