@@ -115,6 +115,7 @@ This repository is continuously updated as I learn and practice more problems.
 | ------- |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/mani-kk-983/DSA/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/mani-kk-983/DSA/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/mani-kk-983/DSA/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
@@ -127,6 +128,7 @@ This repository is continuously updated as I learn and practice more problems.
 | ------- |
 | [0001-two-sum](https://github.com/mani-kk-983/DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
+| [0242-valid-anagram](https://github.com/mani-kk-983/DSA/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/mani-kk-983/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Greedy
 |  |
@@ -142,6 +144,7 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/mani-kk-983/DSA/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/mani-kk-983/DSA/tree/master/0905-sort-array-by-parity) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mani-kk-983/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
