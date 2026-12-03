@@ -89,6 +89,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0069-sqrtx](https://github.com/mani-kk-983/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mani-kk-983/DSA/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/mani-kk-983/DSA/tree/master/0258-add-digits) |
+| [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mani-kk-983/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Dynamic Programming
 |  |
@@ -114,6 +115,7 @@ This repository is continuously updated as I learn and practice more problems.
 | ------- |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/mani-kk-983/DSA/tree/master/0020-valid-parentheses) |
+| [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -129,6 +131,7 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mani-kk-983/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 ## Sliding Window
 |  |
 | ------- |
