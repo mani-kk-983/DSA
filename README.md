@@ -64,6 +64,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
 | [0162-find-peak-element](https://github.com/mani-kk-983/DSA/tree/master/0162-find-peak-element) |
+| [0485-max-consecutive-ones](https://github.com/mani-kk-983/DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/mani-kk-983/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mani-kk-983/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0896-monotonic-array](https://github.com/mani-kk-983/DSA/tree/master/0896-monotonic-array) |
