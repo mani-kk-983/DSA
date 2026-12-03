@@ -65,6 +65,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
 | [0162-find-peak-element](https://github.com/mani-kk-983/DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mani-kk-983/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/mani-kk-983/DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/mani-kk-983/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mani-kk-983/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -165,6 +166,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0027-remove-element](https://github.com/mani-kk-983/DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/mani-kk-983/DSA/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/mani-kk-983/DSA/tree/master/0905-sort-array-by-parity) |
 ## Enumeration
 |  |
