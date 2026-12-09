@@ -219,5 +219,6 @@ This repository is continuously updated as I learn and practice more problems.
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/mani-kk-983/DSA/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/mani-kk-983/DSA/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
