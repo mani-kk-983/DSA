@@ -216,4 +216,8 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/mani-kk-983/DSA/tree/master/0451-sort-characters-by-frequency) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/mani-kk-983/DSA/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
