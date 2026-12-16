@@ -91,6 +91,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0007-reverse-integer](https://github.com/mani-kk-983/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/mani-kk-983/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
+| [0029-divide-two-integers](https://github.com/mani-kk-983/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/mani-kk-983/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/mani-kk-983/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mani-kk-983/DSA/tree/master/0070-climbing-stairs) |
@@ -231,6 +232,7 @@ This repository is continuously updated as I learn and practice more problems.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/mani-kk-983/DSA/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/mani-kk-983/DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/mani-kk-983/DSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/mani-kk-983/DSA/tree/master/0191-number-of-1-bits) |
