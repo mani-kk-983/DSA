@@ -72,6 +72,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0560-subarray-sum-equals-k](https://github.com/mani-kk-983/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mani-kk-983/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0896-monotonic-array](https://github.com/mani-kk-983/DSA/tree/master/0896-monotonic-array) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/mani-kk-983/DSA/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0905-sort-array-by-parity](https://github.com/mani-kk-983/DSA/tree/master/0905-sort-array-by-parity) |
 | [1470-shuffle-the-array](https://github.com/mani-kk-983/DSA/tree/master/1470-shuffle-the-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mani-kk-983/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -105,6 +106,7 @@ This repository is continuously updated as I learn and practice more problems.
 | ------- |
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/mani-kk-983/DSA/tree/master/0070-climbing-stairs) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/mani-kk-983/DSA/tree/master/0898-bitwise-ors-of-subarrays) |
 ## Memoization
 |  |
 | ------- |
@@ -238,5 +240,6 @@ This repository is continuously updated as I learn and practice more problems.
 | [0191-number-of-1-bits](https://github.com/mani-kk-983/DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
 | [0461-hamming-distance](https://github.com/mani-kk-983/DSA/tree/master/0461-hamming-distance) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/mani-kk-983/DSA/tree/master/0898-bitwise-ors-of-subarrays) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/mani-kk-983/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
