@@ -63,6 +63,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0027-remove-element](https://github.com/mani-kk-983/DSA/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/mani-kk-983/DSA/tree/master/0075-sort-colors) |
+| [0136-single-number](https://github.com/mani-kk-983/DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/mani-kk-983/DSA/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/mani-kk-983/DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
@@ -230,6 +231,7 @@ This repository is continuously updated as I learn and practice more problems.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/mani-kk-983/DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/mani-kk-983/DSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/mani-kk-983/DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
