@@ -233,4 +233,5 @@ This repository is continuously updated as I learn and practice more problems.
 | [0137-single-number-ii](https://github.com/mani-kk-983/DSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/mani-kk-983/DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/mani-kk-983/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
