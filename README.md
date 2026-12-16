@@ -94,6 +94,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0069-sqrtx](https://github.com/mani-kk-983/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mani-kk-983/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/mani-kk-983/DSA/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mani-kk-983/DSA/tree/master/0258-add-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mani-kk-983/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -182,6 +183,7 @@ This repository is continuously updated as I learn and practice more problems.
 | ------- |
 | [0002-add-two-numbers](https://github.com/mani-kk-983/DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/mani-kk-983/DSA/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
 ## Tree
 |  |
 | ------- |
@@ -228,4 +230,5 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/mani-kk-983/DSA/tree/master/0137-single-number-ii) |
+| [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
