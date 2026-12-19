@@ -209,6 +209,7 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mani-kk-983/DSA/tree/master/0002-add-two-numbers) |
+| [0237-delete-node-in-a-linked-list](https://github.com/mani-kk-983/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 ## String Matching
 |  |
 | ------- |
