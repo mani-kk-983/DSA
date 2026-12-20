@@ -1,5 +1,6 @@
 class Solution {
 public:
+    // using the memoization
     int climbStairs(int n) {
         vector<int> m(n + 1, -1);
         return helper(n, m);
