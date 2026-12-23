@@ -100,6 +100,7 @@ This repository is continuously updated as I learn and practice more problems.
 | [0231-power-of-two](https://github.com/mani-kk-983/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mani-kk-983/DSA/tree/master/0258-add-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/mani-kk-983/DSA/tree/master/1903-largest-odd-number-in-string) |
+| [3099-harshad-number](https://github.com/mani-kk-983/DSA/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mani-kk-983/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Dynamic Programming
 |  |
