@@ -245,4 +245,8 @@ This repository is continuously updated as I learn and practice more problems.
 | [0461-hamming-distance](https://github.com/mani-kk-983/DSA/tree/master/0461-hamming-distance) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/mani-kk-983/DSA/tree/master/0898-bitwise-ors-of-subarrays) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/mani-kk-983/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mani-kk-983/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
