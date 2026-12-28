@@ -14,7 +14,7 @@ public:
         
         ListNode* curr = head;
         for (int i = 0; i < k; i++) {
-            if (curr == nullptr) return head; // Not enough nodes, don't reverse
+            if (curr == nullptr) return head; 
             curr = curr->next;
         }
 
