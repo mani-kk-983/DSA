@@ -59,6 +59,7 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mani-kk-983/DSA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/mani-kk-983/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mani-kk-983/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/mani-kk-983/DSA/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/mani-kk-983/DSA/tree/master/0053-maximum-subarray) |
@@ -127,6 +128,7 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/mani-kk-983/DSA/tree/master/0012-integer-to-roman) |
+| [0014-longest-common-prefix](https://github.com/mani-kk-983/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/mani-kk-983/DSA/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/mani-kk-983/DSA/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/mani-kk-983/DSA/tree/master/0451-sort-characters-by-frequency) |
@@ -253,4 +255,8 @@ This repository is continuously updated as I learn and practice more problems.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mani-kk-983/DSA/tree/master/0020-valid-parentheses) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/mani-kk-983/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
