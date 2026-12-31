@@ -1,5 +1,8 @@
-DELETE p1 
-FROM Person p1
-INNER JOIN Person p2 
-WHERE p1.email = p2.email 
-AND p1.id > p2.id;
+DELETE FROM Person
+WHERE id NOT IN (
+    SELECT min_id FROM (
+        SELECT MIN(id) as min_id 
+        FROM Person 
+        GROUP BY email
+    ) as keep_ids
+);
